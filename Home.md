@@ -30,6 +30,7 @@ Un grafo es una estructura matemática que consiste en un conjunto de puntos (v�
 
 El ordenamiento por inserción es un algoritmo de ordenamiento sencillo que funciona comparando elementos adyacentes y moviéndolos a la posición correcta. El algoritmo comienza comparando el primer elemento de la lista con el segundo elemento. Si el primer elemento es mayor que el segundo elemento, el primer elemento se intercambia con el segundo elemento. Luego, el algoritmo compara el segundo elemento con el tercer elemento, y así sucesivamente. El algoritmo continúa hasta que se haya ordenado toda la lista.
 
-# Estudiantes:Kendall Fernández , Melissa Vásquez, Jefferson Arias, Ernesto Zawadzki
+# Estudiantes
+Kendall Fernández , Melissa Vásquez, Jefferson Arias, Ernesto Zawadzki
 
 
